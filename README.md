@@ -37,6 +37,10 @@ Atualmente trabalhando no **Projeto Frotas** (TypeScript).
   <img src="https://streak-stats.demolab.com?user=EduardoSoftwr&locale=pt_BR&background=0a0a0a&border=4a1522&stroke=4a1522&ring=800020&fire=e0566f&currStreakNum=f2e9eb&sideNums=f2e9eb&currStreakLabel=e0566f&sideLabels=f2e9eb&dates=b8a3a8" />
 </div>
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/EduardoSoftwr/EduardoSoftwr/output/snake.svg" alt="Cobrinha comendo as contribuições" width="100%" />
+</div>
+
 ### <img src="https://img.shields.io/badge/-%20-800020?style=flat-square" height="14" /> Projetos em destaque
 
 | Projeto | Descrição | Tecnologia |
